@@ -20,3 +20,5 @@ Restore process is done only from CLI
 
 `ruby scripts/global_restore.rb -f <backup_file>`
 
+**WARNING** This will destroy your current database!
+
